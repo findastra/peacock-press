@@ -3,7 +3,7 @@
 By Astra. Publisher Peacock's Pet Program in Astra's PetOS. The hub's rules come first:
 [findastra/astras-pet-os](https://github.com/findastra/astras-pet-os) (its AGENTS.md and
 [PET-FILES.md](https://github.com/findastra/astras-pet-os/blob/main/PET-FILES.md)). Changes to this Pet's job, status
-or audit are submitted to the Friendly Farmer through the hub, never written into the hub directly.
+or audit are submitted to the Friendly Farmer through `hub.submit` in pet.json, never written into the hub directly.
 
 - **Writing in a book:** follow [tell-a-serial](.claude/skills/tell-a-serial/SKILL.md). Read the book's whole rules
   file and its last two chapters before writing. Never skim.

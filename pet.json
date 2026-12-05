@@ -1,34 +1,47 @@
 {
   "pet": "Publisher Peacock",
   "program": "Peacock Press",
-  "kind": "pet program",
-  "number": 88,
+  "kind": "pet-program",
   "owner": "Astra",
   "sprite": null,
   "job": "Keeps every book and story Astra writes in one library: where each lives, its writing guide and canon, and the story-writing tricks that keep chapters consistent.",
   "runs_on": "any agent seat (Claude Code, Codex) opened in this repo or a story repo",
   "entry": "library.json",
   "status": "hatching",
-  "cage": {
-    "topic": null,
+  "hub": {
     "home": "https://github.com/findastra/astras-pet-os",
-    "repository": "https://github.com/findastra/astras-pet-os"
+    "submit": {}
   },
   "audit": {
-    "cadence": "before every writing session, and weekly",
-    "subject": "each story's rules, chapter list and continuity: does the newest chapter break anything its guide or canon says?",
-    "needs": "the story repos listed in library.json"
+    "cadence": "weekly",
+    "subject": "each book's rules, chapter list and continuity: does the newest chapter break anything its rules or canon say?",
+    "needs": "read access to the story repos listed in library.json"
   },
   "framework": "PET-PROGRAM-FRAMEWORK.md (page not built yet)",
   "tools": [],
   "tricks": [
-    { "name": "peacock-press-v0.1-tell-a-serial-trick-v0.1", "path": ".claude/skills/tell-a-serial/SKILL.md", "by": "Astra" },
-    { "name": "story-skills (24 tricks)", "path": ".claude/skills/", "by": "Daniel Dewhurst, MIT, third-party" },
-    { "name": "author-toolkit (6 tricks)", "path": ".claude/skills/", "by": "rhavekost, MIT, third-party" }
+    {
+      "name": "peacock-press-v0.1-tell-a-serial-trick-v0.1",
+      "path": ".claude/skills/tell-a-serial/SKILL.md",
+      "by": "Astra"
+    },
+    {
+      "name": "story-skills (24 tricks)",
+      "path": ".claude/skills/",
+      "by": "Daniel Dewhurst, MIT, third-party"
+    },
+    {
+      "name": "author-toolkit (6 tricks)",
+      "path": ".claude/skills/",
+      "by": "rhavekost, MIT, third-party"
+    }
   ],
   "links": {
     "hub": "https://github.com/findastra/astras-pet-os",
-    "stories": ["https://github.com/findastra/wren-and-halyard", "https://github.com/findastra/iris-the-origin-story"]
+    "stories": [
+      "https://github.com/findastra/wren-and-halyard",
+      "https://github.com/findastra/iris-the-origin-story"
+    ]
   },
   "built_with": "Claude Opus 5.5 (claude-opus-5-5), 2026-12-05"
 }
