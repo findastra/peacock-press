@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "about": "Peacock Press's library: every book and story Astra writes, where it lives and which rules an agent reads before writing in it. Story text stays in each story's own repo; this file only points to it.",
+  "updated": "2026-12-05",
+  "books": [
+    {
+      "id": "wren-and-halyard",
+      "title": "Wren and Halyard",
+      "kind": "serial novel (four-book series)",
+      "repo": "https://github.com/findastra/wren-and-halyard",
+      "visibility": "private",
+      "rules": "WRITING-GUIDE.md",
+      "chapters": "chapters/",
+      "also_kept_in": "Claude Doc \"Wren and Halyard\": https://claude.ai/artifact/EkGYKbZEkJoEzE9cTGxtxv",
+      "told": "aloud, in parts of about 1,000 words (tell-a-serial trick)",
+      "status": "Book One done (chapters 1-35); Book Two under way, chapter 36 saved, 37.1 waiting for Astra's OK"
+    },
+    {
+      "id": "iris-the-origin-story",
+      "title": "Iris, the Origin Story",
+      "kind": "bedtime serial, being shaped into a book",
+      "repo": "https://github.com/findastra/iris-the-origin-story",
+      "rules": "canon/rules.md and canon/characters.md",
+      "chapters": "story/chapters/",
+      "running_order": "story/episode-guide.md",
+      "told": "aloud at bedtime (tell-a-serial trick)",
+      "status": "Chapters 1-50 listed on its README; some older chapters are outline only while their text is recovered"
+    }
+  ]
+}
