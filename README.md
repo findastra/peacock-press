@@ -15,6 +15,11 @@ Peacock Press is the home for every book and story Astra writes: novels, bedtime
   - 24 tricks from Story Skills and 6 from Author Toolkit (continuity, series bibles, voice, structure, line editing
     and more). Where they come from: [THIRD-PARTY.md](THIRD-PARTY.md).
 
+## The method
+
+[METHOD.md](METHOD.md) explains the Read-Aloud Method: how Astra writes serials with an AI, why it works, and how
+anyone can copy this repo and do the same. A rules-file template for a new book is in [`templates/`](templates/).
+
 ## The library today
 
 | Book | Where it lives | Rules an agent reads first |
