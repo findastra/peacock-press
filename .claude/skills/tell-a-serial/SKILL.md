@@ -25,6 +25,8 @@ telling Wren and Halyard chapter 37. Every rule here is one she has had to say o
   leaving notes").
 - **Never break the fourth wall.** No chapter numbers, book numbers or "the story" inside the story. Characters name
   past events by what happened.
+- **Everyone has their own skills.** Side characters know what their lives taught them, not what the hero knows
+  (Wren and Halyard: Mara is a wedding photographer; she notices something odd and calls, and the experts explain).
 - **Nobody makes promises or habits they never made.** Re-read the scenes you lean on.
 - **Real technical claims must be real** (see the book's own rules on what may be taught).
 
